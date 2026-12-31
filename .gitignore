@@ -70,4 +70,5 @@ logs/
 
 # Streamlit
 .streamlit/
-node_modules
+.env
+.vscode/
